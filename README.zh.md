@@ -12,7 +12,7 @@
 dsh plugin --profile <profile> add dsh-preview-market
 ```
 
-打开 **设置 → 预览市场**（同一个面板也在 **设置 → 插件** 下）。
+打开 **设置 → 预览市场**。
 
 从 `dsh-media-preview` / `dsh-blend-preview` / `dsh-stl-preview` 升级？见 [MIGRATION.md](MIGRATION.md)。
 

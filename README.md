@@ -1,6 +1,6 @@
 # dsh-preview-market
 
-A **vertical preview market** for DeepSeek Harness. A top-level settings section (and a Settings → Plugins tab) lists the preview plugins that exist for DSH, shows which ones the active profile already has, and hands installs/updates to [dsh-market](https://github.com/dsh-market/dsh-market) or the official `dsh plugin` command.
+A **vertical preview market** for DeepSeek Harness. A top-level settings section lists the preview plugins that exist for DSH, shows which ones the active profile already has, and hands installs/updates to [dsh-market](https://github.com/dsh-market/dsh-market) or the official `dsh plugin` command.
 
 It is not a general plugin market, and it does not implement previews itself: every preview plugin stays an independent Loader entry with its own repository, version and settings. The market only provides the catalog, the installed view and the entry points.
 
@@ -12,7 +12,7 @@ It is not a general plugin market, and it does not implement previews itself: ev
 dsh plugin --profile <profile> add dsh-preview-market
 ```
 
-Open **Settings → Preview market** (the same panel is also under **Settings → Plugins**).
+Open **Settings → Preview market**.
 
 Upgrading from `dsh-media-preview` / `dsh-blend-preview` / `dsh-stl-preview`? See [MIGRATION.md](MIGRATION.md).
 
@@ -82,7 +82,7 @@ Settings → Plugins → Preview market (namespace `preview-market`):
 
 | Key | Default | Meaning |
 |---|---|---|
-| `enabled` | `true` | Register the routes, the top-level section and the Settings → Plugins tab. |
+| `enabled` | `true` | Register the routes and the top-level section. |
 | `routeRoot` | `/api/preview-market` | Authenticated route root; must stay under `/api`. |
 | `profileDir` | `""` | Profile to inspect. Empty uses the Host `profileContext`, then `$DSH_HOME/profiles/desktop`. |
 | `debug` | `false` | Reserved for request diagnostics. |

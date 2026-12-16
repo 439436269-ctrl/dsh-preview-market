@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import vm from "node:vm";
 
-test("the bundle registers a Settings section and the Plugins tab", async () => {
+test("the bundle registers a Settings section", async () => {
   const source = await readFile(new URL("../lib/client.js", import.meta.url), "utf8");
   let registration;
   const captured = [];
@@ -55,11 +55,9 @@ test("the bundle registers a Settings section and the Plugins tab", async () => 
     }
   };
   module.apply(ctx);
-  assert.equal(captured.length, 2);
+  assert.equal(captured.length, 1);
   const section = captured.find((spec) => spec.name === "settings.section");
-  const tab = captured.find((spec) => spec.name === "settings.plugins.tab");
+  assert.equal(captured.some((spec) => spec.name === "settings.plugins.tab"), false);
   assert.equal(section?.id, "preview-market");
-  assert.equal(tab?.id, "dsh-preview-market");
   assert.equal(typeof section?.label(), "string");
-  assert.equal(typeof tab?.label(), "string");
 });

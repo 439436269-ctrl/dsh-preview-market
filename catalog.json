@@ -7,7 +7,7 @@
       "capability": "blender",
       "kind": "three",
       "repo": "https://github.com/439436269-ctrl/dsh-preview-blender",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "minDsh": "0.2.0-rc.2",
       "requires": [
         "blender"
@@ -31,7 +31,7 @@
       "capability": "media",
       "kind": "media",
       "repo": "https://github.com/439436269-ctrl/dsh-preview-media",
-      "version": "0.1.5",
+      "version": "0.1.7",
       "minDsh": "0.2.0-rc.2",
       "requires": [],
       "extensions": [
@@ -103,7 +103,7 @@
       "capability": "snip",
       "kind": "tool",
       "repo": "https://github.com/439436269-ctrl/dsh-preview-snip",
-      "version": "0.3.0",
+      "version": "0.3.2",
       "minDsh": "0.2.0-rc.2",
       "requires": [],
       "description": {
@@ -119,7 +119,7 @@
       "capability": "stl",
       "kind": "three",
       "repo": "https://github.com/439436269-ctrl/dsh-preview-stl",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "minDsh": "0.2.0-rc.2",
       "requires": [],
       "extensions": [

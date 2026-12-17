@@ -1,7 +1,7 @@
 {
   "name": "dsh-preview-market",
-  "version": "0.1.14",
-  "description": "Vertical preview market for DeepSeek Harness: discover, install and configure preview plugins (media, Blender, STL, ...) from one panel.",
+  "version": "0.1.15",
+  "description": "[DSH 0.3.0-rc.3 ✓] Vertical preview market for DeepSeek Harness: discover, install and configure preview plugins (media, Blender, STL, ...) from one panel.",
   "type": "module",
   "license": "MIT",
   "author": "439436269-ctrl",
@@ -53,7 +53,8 @@
         "0.2.0-rc.2": "compatible",
         "0.2.1-rc.2": "compatible",
         "0.2.2-rc.1": "compatible",
-        "0.3.0-rc.2": "compatible"
+        "0.3.0-rc.2": "compatible",
+        "0.3.0-rc.3": "compatible"
       }
     }
   },
